@@ -1,0 +1,12 @@
+/target/
+/data/
+/logs/
+.env
+.env.*
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.pem
+*.key
+.DS_Store
